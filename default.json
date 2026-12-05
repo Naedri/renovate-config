@@ -25,8 +25,9 @@
     },
     {
       "groupName": "Docker",
-      "matchManagers": ["docker"]
-    }
+      "matchManagers": ["docker"],
+      "pinDigests": true
+    },
   ],
   "prConcurrentLimit": 1,
   "prHourlyLimit": 1,
